@@ -2,7 +2,7 @@
 | URL | 설명 | 반환 객체 |
 |--|--|--|
 | /api/locations?= | 측정소 전체 목록과 위치 반환 | Iterator&lt;Location&gt; |
-| /api/location?=/dust-status | 특정 측정소에서 측정한 최근 24시간 측정 결과 반환 | DustStatuts |
+| /api/location?=/dust-status | 특정 측정소에서 측정한 최근 24시간 측정 결과 반환 | DustStatus |
 | /api/dust/forecast| 미세먼지 예보 | Forecast |
 
 # MockupAPI
