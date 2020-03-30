@@ -52,7 +52,7 @@ GET /api/dust/forecast HTTP1.1
 		imageUrl7 : "http://www.airkorea.or.kr/file/viewImage/?atch_id=56593"
 		informOverall : "○[미세먼지] 전 권역의 농도가 전일보다 다소 낮을 것으로 예상됨."
 		informGrade : {
-			"서울 : 예보없음,제주 : 예보없음,전남 : 예보없음,전북 : 예보없음,광주 : 예보없음"
+		    "서울 : 예보없음,제주 : 예보없음,전남 : 예보없음,전북 : 예보없음,광주 : 예보없음"
 	}
 }
 ```
