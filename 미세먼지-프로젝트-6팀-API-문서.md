@@ -6,23 +6,23 @@
 | /api/dust/forecast| 미세먼지 예보 | Forecast |
 
 # MockupAPI
-GET /api/locations?tmX=244148.546388&tmY=412423.75772 HTTP1.1
+GET /api/locations?latitude=36.5&longitude=138 HTTP1.1
 ```java
 {	
 	code : 200,
 	message : "success",
-	data : {
+	data : 
+        {
 		stationName : "창전동"
 		tm : 8.6
 	}
-		data : {
 		stationName : "설성면"
 		tm : 9.3
 	}
 }
 ```
 
-GET /api/location?tmX=244148.546388&tmY=412423.75772/dust-status HTTP1.1
+GET /api/location?latitude=36.5&longitude=138/dust-status HTTP1.1
 ```java
 {	
 	code : 200,
