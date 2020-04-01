@@ -22,7 +22,7 @@ GET /api/locations?latitude=36.5&longitude=138 HTTP1.1
 }
 ```
 
-GET /api/location/dust-status?latitude=36.5&longitude=138 HTTP1.1
+GET /api/dust-status/location?latitude=36.5&longitude=138 HTTP1.1
 ```java
 {
     "code": 200,
