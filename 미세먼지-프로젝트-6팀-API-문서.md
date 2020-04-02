@@ -6,7 +6,7 @@
 | /api/dust/forecast | 미세먼지 예보 | Forecast |
 
 # MockupAPI
-GET /api/locations?longitude=138&latitude=36.5 HTTP1.1
+GET /api/station/locations?longitude=138&latitude=36.5 HTTP1.1
 ```java
 {	
     "code" : 200,
