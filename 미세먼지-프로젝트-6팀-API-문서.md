@@ -1,6 +1,6 @@
 # Dust-6 API
 | URL | 설명 |
-|--|--|--|
+|--|--|
 | /api/dust-status/locations?= | 측정소 전체 목록과 위치 반환 |
 | /api/dust-status/location?= | 특정 측정소에서 측정한 최근 24시간 측정 결과 반환 |
 | /api/dust/forecast | 미세먼지 예보 |
